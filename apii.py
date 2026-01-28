@@ -27,6 +27,8 @@ def get_temperature_only(latitude,longitude):
     print(temp)
     return temp
 
-current_latest = get_temperature_only(48,2)
-print(f"temprature of paris is {current_latest}")
+paris_temp = get_temperature_only(48,2)
+print(f"temprature of paris is {paris_temp}")
+
+
 
